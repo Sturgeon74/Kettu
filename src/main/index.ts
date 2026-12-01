@@ -178,7 +178,7 @@ import {
 } from './window'
 
 // Must match appId in electron-builder.yml so Windows groups taskbar entries correctly.
-const APP_USER_MODEL_ID = 'sh.kettu.app'
+const APP_USER_MODEL_ID = 'com.sturgeon74.kettucustom.mac'
 // Outbound patch pace (ms) requested from remote hosts while all desktop windows are hidden/minimized.
 const HIDDEN_REMOTE_PACE_MS = 250
 

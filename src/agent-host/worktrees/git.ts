@@ -226,7 +226,7 @@ export function createWorktreeGit(deps: WorktreeGitDeps): WorktreeGit {
       .update(pathKey(projectPath, platform))
       .digest('hex')
       .slice(0, 8)
-    const fallback = p.join(homeDir, '.kettu', 'worktrees', `${name}-${hash}`)
+    const fallback = p.join(homeDir, '.kettu-custom', 'worktrees', `${name}-${hash}`)
     await mkdir(fallback, { recursive: true })
     return canonical(fallback)
   }
