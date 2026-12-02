@@ -1,5 +1,5 @@
-appId: sh.kettu.app
-productName: Kettu
+appId: com.sturgeon74.kettucustom.mac
+productName: Kettu Custom
 directories:
   buildResources: build
   output: dist
@@ -41,11 +41,7 @@ npmRebuild: false
 # debug mode (--debug) opens its inspectors from code instead, which the fuse leaves working.
 electronFuses:
   enableNodeCliInspectArguments: false
-publish:
-  provider: github
-  owner: KettuAI
-  repo: Kettu
-  releaseType: draft
+publish: null
 
 mac:
   category: public.app-category.developer-tools
